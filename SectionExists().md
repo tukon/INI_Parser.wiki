@@ -1,8 +1,10 @@
 # bool SectionExists(std::string section)
 
+Used to check if a section exists without mucking around with exceptions. Is not case sensitive.
+
 ## Arguments
 
-`section`: Name of the section to look for. This is not case sensitive.
+`section`: Name of the section to look for.
 
 ## Returns
 
