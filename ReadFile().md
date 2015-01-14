@@ -16,7 +16,7 @@ One of the following `char` values:
 
 `INI_READ_MALFORMED = 2;` Header missing a `]` or non-header line with no `=` (and therefore not a valid key)
 
-`INI_READ_NO_HEADERS = 3;` No headers found: the file must be empty, or contain just comments and/or blank lines.
+`INI_READ_NO_SECTIONS = 3;` No sectoins found: the file must be empty, or contain just comments and/or blank lines.
 
-`INI_READ_KEY_WITH_NO_HEADER = 4;` Keys were found before the first header was.
+`INI_READ_KEY_WITH_NO_SECTION = 4;` Keys were found before the first section was.
 
