@@ -1,4 +1,4 @@
-# INI Parser
+# INI_Parser
 
 A simple C++ class for parsing INI files.
 
@@ -6,4 +6,5 @@ A simple C++ class for parsing INI files.
 
 ## Reference
 
-[ReadFile()](https://github.com/Zelda64fan/INI_Parser/wiki/ReadFile%28%29)
+- [ReadFile()](https://github.com/Zelda64fan/INI_Parser/wiki/ReadFile%28%29)
+- [HeaderExists()](https://github.com/Zelda64fan/INI_Parser/wiki/HeaderExists%28%29)
