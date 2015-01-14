@@ -16,4 +16,4 @@ key=
 
 ## Exceptions
 
-Throws `HeaderNotFoundException` if the header doesn't exist, and `KeyNotFoundException` if the key doesn't.
+Throws [`HeaderNotFoundException`](https://github.com/Zelda64fan/INI_Parser/wiki/HeaderNotFoundException) if the header doesn't exist, and [`KeyNotFoundException`](https://github.com/Zelda64fan/INI_Parser/wiki/KeyNotFoundException) if the key doesn't.
