@@ -13,3 +13,7 @@ A simple C++ class for parsing INI files.
 - [KeyExists()](https://github.com/Zelda64fan/INI_Parser/wiki/KeyExists%28%29)
 - [GetKeyValue()](https://github.com/Zelda64fan/INI_Parser/wiki/GetKeyValue%28%29)
 - [Unload()](https://github.com/Zelda64fan/INI_Parser/wiki/Unload%28%29)
+
+### Exceptions
+
+- [HeaderNotFoundException](https://github.com/Zelda64fan/INI_Parser/wiki/HeaderNotFoundException)
