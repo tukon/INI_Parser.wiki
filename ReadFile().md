@@ -1,4 +1,4 @@
-# int ReadFile(std::string file)
+# char ReadFile(std::string file)
 
 ## Arguments
 
