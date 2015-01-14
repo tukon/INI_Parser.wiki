@@ -1,8 +1,10 @@
 # char ReadFile(std::string file)
 
+Reads the contents of the file into memory so the keys in it can be processed. Afterwards it should be unloaded with [`Unload()`](https://github.com/Zelda64fan/INI_Parser/wiki/Unload()) to avoid wasting memory.
+
 ## Arguments
 
-std::string `file`: The name of the file to read. This is passed directly to a `std::ifstream` so the normal rules for that
+`std::string file`: The name of the file to read. This is passed directly to a `std::ifstream` so the normal rules for that
 apply.
 
 ## Returns
