@@ -10,4 +10,4 @@
 
 ## Exceptions
 
-Will throw `HeaderNotFoundException` if `header` is not found.
+Will throw [`HeaderNotFoundException`](https://github.com/Zelda64fan/INI_Parser/wiki/HeaderNotFoundException) if `header` is not found.
