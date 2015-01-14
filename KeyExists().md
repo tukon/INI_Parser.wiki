@@ -1,7 +1,7 @@
-# bool KeyExists(std::string header, std::string key)
+# bool KeyExists(std::string section, std::string key)
 
 ## Arguments
-`std::string header`: Name of the header to look in. An exception is thrown if it doesn't exist: see below.
+`std::string section`: Name of the section to look in. An exception is thrown if it doesn't exist: see below.
 
 `std::string key`: Name of the key to look for.
 
@@ -10,4 +10,4 @@
 
 ## Exceptions
 
-Will throw [`HeaderNotFoundException`](https://github.com/Zelda64fan/INI_Parser/wiki/HeaderNotFoundException) if `header` is not found.
+Will throw [`sectionNotFoundException`](https://github.com/Zelda64fan/INI_Parser/wiki/SectionNotFoundException) if `section` is not found.
