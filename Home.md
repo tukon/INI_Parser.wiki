@@ -2,7 +2,46 @@
 
 A simple C++ class for parsing INI files.
 
-More information is available in the [`README.md`](https://github.com/Zelda64fan/INI_Parser/blob/master/README.md) file and the [`INI_PARSER.h`](https://github.com/Zelda64fan/INI_Parser/blob/master/INI_Parser.h) file.
+It's for reading files structured like this:
+
+```
+; Lines starting with ; or # are comments
+[Section0]
+key0=value0
+key1=value1
+key2=value2
+; ...
+
+[Section1]
+key0=value0
+key1=value1
+; ...
+```
+
+You use it like this:
+
+```
+#include "INI_Parser.h"
+
+...
+
+INI_Parser ip;
+ip.ReadFile("file.ini");
+try {
+	value1 = ip.GetKeyValue("Section", "Key1");
+	value2 = ip.GetKeyValue("Section", "Key1");
+	...
+} catch (SectionNotFoundException h) {
+	std::cout << "Section " << h.GetName() << " wasn't found" << std::endl;
+} catch (KeyNotFoundException k) {
+	std::cout << "Key " << k.GetSectionName() << "/" << k.GetName() <<
+		" wasn't found" << std::endl;
+}
+ip.Unload()
+```
+
+To use it you only need the `INI_Parser.h` and `INI_Parser.cpp` files.
+More information is available on the pages below and in the [`INI_Parser.h`](https://github.com/Zelda64fan/INI_Parser/blob/master/INI_Parser.h) file.
 
 ## Reference
 
